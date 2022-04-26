@@ -1,1 +1,12 @@
-Welcome to the Travel-Bucket wiki!
+#Welcome to the Travel-Bucket wiki!
+Travel Bucket, a Wanderlog clone, is a travel planning website for users to customize their own trip based on destination and available dates. Users are also able to add, edit, and delete any places/events to visit during the day; able to add, edit, delete any notes for the trip; and share the trip with other users with edit privileges. Make vacation planning a lot more useful and fun! 
+
+## [Feature List](https://github.com/YinYang117/Travel-Bucket/wiki/MVP-Feature-List)
+List of features needed for the minimum viable product, MVP
+
+## [User Stories and Acceptance Criteria]
+TBD..
+
+## [Database Schema]
+TBD..
+
