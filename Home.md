@@ -4,9 +4,9 @@ Travel Bucket, a Wanderlog clone, is a travel planning website for users to cust
 ## [Feature List](https://github.com/YinYang117/Travel-Bucket/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
-## [User Stories and Acceptance Criteria]
+## [User Stories and Acceptance Criteria](https://github.com/YinYang117/Travel-Bucket/wiki/MVP-Feature-List)
 TBD..
 
-## [Database Schema]
+## [Database Schema](https://github.com/YinYang117/Travel-Bucket/wiki/MVP-Feature-List)
 TBD..
 
