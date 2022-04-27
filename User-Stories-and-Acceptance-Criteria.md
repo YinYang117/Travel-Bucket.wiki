@@ -1,5 +1,3 @@
-# **User Stories And Acceptance Criteria**
-
 
 ## **Users**
 
