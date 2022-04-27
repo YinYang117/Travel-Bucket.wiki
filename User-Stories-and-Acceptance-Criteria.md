@@ -155,5 +155,42 @@
   *  The event should be highlighted to draw attention, moved to the bottom of the trip days (or in the case of a multi-day event it  remains on all valid days and highlight each instance) with an error-like message to inform me that the dates for that event are no longer completely valid for this trip
      * So that I easily edit that event date without entering all the event details again.
 
+## **Notes**
+
+### **Create**
+* As a logged-in user on the TravelBucket website I would like to post notes
+  * So I can write details pertaining to my trip for specific days
+*Acceptance Criteria: 
+  * A button should exist on the individual trip page which allows a user to post a note. 
+  * Once the user clicks on the button, a form will pop up to ask the user to write any notes that they want. 
+A submit button will be present on the form in order for the user to submit their notes. 
+If all of the required fields are filled out, then the notes will be created.
+If any of the fields are invalid, then an error message will pop up to notify the user to correct the necessary fields. 
+The submitted notes will show up on the individual trip page.
+	
+	View Notes
+	As a logged-in user, I can view my notes by clicking on the individual trip page and scrolling to the day that I wrote the notes on. 
+So I can look at my notes
+
+	Acceptance Criteria:
+Clicking on a trip on the homepage would redirect the user to an individual trip page which would display all the notes written by the user.
+ 
+	Updating the Notes
+	A logged-in user can edit their notes
+So I can correct any mistakes or add onto my previous notes. 
+	Acceptance Criteria:
+There is an edit button on the individual trip page which allows the user to update their notes through a form that will pop up. 
+If a user is not the owner of the notes, then the edit button will not show up. 
+The owner of the notes can edit their notes. 
+If the edits are invalid or empty, then an error message will pop up notifying the user to complete their notes correctly. 
+Once the edit form is completed, the updated notes will show up on the individual trip page. 
+	Deleting Notes
+		As a logged in user, I can delete any notes that I own
+So I can remove notes that are no longer needed.
+	Acceptance Criteria:
+There is a delete button for notes on the individual trips page that will allow the user to delete their notes.
+If a user is not the owner of the notes, then the delete button will not show up. 
+Once the delete button is pressed, the note will be removed from the individual pet page. 
+
 
 
