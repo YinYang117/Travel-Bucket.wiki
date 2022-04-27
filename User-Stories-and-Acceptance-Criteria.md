@@ -55,21 +55,22 @@
 ### **View**
 
 
-* As a user or demo user, when I log in, I should be able to see my trips and/or trips I have been added onto in the home page.
+* When I log in, I should be able to see my trips and/or trips I have been added onto in the home page.
   * So that I can view all the trips I am associated with.
 * As a user or demo user, I should be able to select an individual trip to see its details and be redirected to that trip detail page.
   * So that I can view the details for a single trip.
 
 * Acceptance Criteria:
- * After login, users should be redirected to their home page which has a list of their trips.
- * The list of trips should be easy to read and tell apart from each other
- * Trips that the users created themselves should look a bit different from trips that the users have been added onto.
- * The individual trips displayed should be clickable, thus allowing the user to view the trip details.
+  * After login, users should be redirected to their home page which has a list of their trips.
+  * The list of trips should be easy to read and tell apart from each other
+  * Trips that the users created themselves should look a bit different from trips that the users have been added onto.
+  * The individual trips displayed should be clickable, thus allowing the user to view the trip details.
+
 
 ### **Create**
 
 
-* As a logged in user I should be able to add a new trip from the home page.
+* I should be able to add a new trip from the home page.
   * So that I can create a new trip to plan.
 
 * Acceptance Criteria:
@@ -96,7 +97,7 @@
 ### **Delete**
 
 
-* As a logged in user, I can delete my own trips.
+* I can delete my own trips.
   * So that I can remove any trips I own.
 
 * Acceptance Criteria:
@@ -162,7 +163,7 @@
 
 ### **View**
 
-* As a logged-in user, I can view my notes by clicking on the individual trip page and scrolling to the day that I wrote the notes on. 
+* I can view my notes by clicking on the individual trip page and scrolling to the day that I wrote the notes on. 
   * So I can look at my notes
 
 * Acceptance Criteria:
@@ -170,7 +171,7 @@
  
 
 ### **Create**
-* As a logged-in user on the TravelBucket website I would like to post notes
+* On the TravelBucket website I would like to post notes
   * So I can write details pertaining to my trip for specific days
 *Acceptance Criteria: 
   * A button on the trip page, and each day of the trip, allows a user to post a note. 
@@ -182,7 +183,7 @@
 	
 
 ### **Update**
-* A logged-in user can edit their own notes
+* I can edit their own notes
   * So I can correct any mistakes or add onto my previous notes. 
 * Acceptance Criteria:
   * If the user is the owner of a note, there will be an edit button which allows the user to update that note through a form that will pop up. 
@@ -191,12 +192,13 @@
   * Once the edit form is completed and submitted successfully, the note will update automatically. 
 	
 ### **Delete**
-* As a logged in user, I can delete any notes that I own
+* I can delete any notes that I own
   * So I can remove notes that are no longer needed.
+
 * Acceptance Criteria:
-* If a user is the owner, there will be a delete button for each note they own on the trip page.
-* If a user is not the owner of the note, then the delete button will not show up. 
-* Once the delete button is pressed, the note will be removed. 
+  * If a user is the owner, there will be a delete button for each note they own on the trip page.
+  * If a user is not the owner of the note, then the delete button will not show up. 
+  * Once the delete button is pressed, the note will be removed. 
 
 
 
