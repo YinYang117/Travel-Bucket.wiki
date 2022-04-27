@@ -1,4 +1,4 @@
-# **User Stories**
+# **User Stories And Acceptance Criteria**
 
 
 ## **Users**
@@ -52,7 +52,9 @@
 
 ## **Trips**
 
-### **Read**
+* As a logged in User:
+
+### **View**
 
 
 * As a user or demo user, when I log in, I should be able to see my trips and/or trips I have been added onto in the home page.
@@ -130,7 +132,7 @@
       *  So that I can fill my trip up with fun stuff. 
       * And I can see it dynamically update with the new event on the trip
 
-### **Edit**
+### **Update**
 
  * I want to edit my own events
    * Selecting a specific event to get the edit options to appear
@@ -155,7 +157,19 @@
   *  The event should be highlighted to draw attention, moved to the bottom of the trip days (or in the case of a multi-day event it  remains on all valid days and highlight each instance) with an error-like message to inform me that the dates for that event are no longer completely valid for this trip
      * So that I easily edit that event date without entering all the event details again.
 
+
 ## **Notes**
+
+* As a logged in User:
+
+### **View**
+
+* As a logged-in user, I can view my notes by clicking on the individual trip page and scrolling to the day that I wrote the notes on. 
+  * So I can look at my notes
+
+* Acceptance Criteria:
+  * An individual trip page should display all the notes written for that trip and its days.
+ 
 
 ### **Create**
 * As a logged-in user on the TravelBucket website I would like to post notes
@@ -168,15 +182,8 @@
       * If any of the fields are invalid, then an error message will pop up to notify the user to correct the necessary fields. 
     * The submitted note will show up on the individual trip page.
 	
-### **View Notes**
 
-* As a logged-in user, I can view my notes by clicking on the individual trip page and scrolling to the day that I wrote the notes on. 
-  * So I can look at my notes
-
-* Acceptance Criteria:
-  * An individual trip page should display all the notes written for that trip and its days.
- 
-### **Updating the Notes**
+### **Update**
 * A logged-in user can edit their own notes
   * So I can correct any mistakes or add onto my previous notes. 
 * Acceptance Criteria:
@@ -185,7 +192,7 @@
   * If the edits are empty or invalid, then an error message will pop up notifying the user to complete their notes correctly. 
   * Once the edit form is completed and submitted successfully, the note will update automatically. 
 	
-### **Deleting Notes**
+### **Delete**
 * As a logged in user, I can delete any notes that I own
   * So I can remove notes that are no longer needed.
 * Acceptance Criteria:
