@@ -152,22 +152,8 @@
 
 * When a **trip** gets edited, and the dates changed, and an event is no longer on a valid trip date
   *  I want that event to not disappear.
-  *  The event should be highlighted to draw attention, moved to the bottom of the trip days (or in the case of a multi-day event it should remain on all valid days and highlight each instance) with an error-like message to inform me that the dates for that event are no longer completely valid for this trip
-So that I easily edit that event date without entering all the event details again.
+  *  The event should be highlighted to draw attention, moved to the bottom of the trip days (or in the case of a multi-day event it  remains on all valid days and highlight each instance) with an error-like message to inform me that the dates for that event are no longer completely valid for this trip
+     * So that I easily edit that event date without entering all the event details again.
 
 
-
-
-
-
-
-
-
-
-
-
-There should be an ‘Edit’ button on each trip so the trip can be edited.
-There should be a ‘Delete’ button on each trip
-There should be an ‘Add Event’ button under each day of the trip for users to add events.
-There should be an ‘Edit’ button on each event so the event can be edited.
 
