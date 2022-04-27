@@ -161,36 +161,37 @@
 * As a logged-in user on the TravelBucket website I would like to post notes
   * So I can write details pertaining to my trip for specific days
 *Acceptance Criteria: 
-  * A button should exist on the individual trip page which allows a user to post a note. 
-  * Once the user clicks on the button, a form will pop up to ask the user to write any notes that they want. 
-A submit button will be present on the form in order for the user to submit their notes. 
-If all of the required fields are filled out, then the notes will be created.
-If any of the fields are invalid, then an error message will pop up to notify the user to correct the necessary fields. 
-The submitted notes will show up on the individual trip page.
+  * A button on the trip page, and each day of the trip, allows a user to post a note. 
+    * Clicking the button, a form will pop up to ask the user to write a note. 
+    * A submit button on the form allows the user to submit their note.
+      * If its a valid note, the note will be created.
+      * If any of the fields are invalid, then an error message will pop up to notify the user to correct the necessary fields. 
+    * The submitted note will show up on the individual trip page.
 	
-	View Notes
-	As a logged-in user, I can view my notes by clicking on the individual trip page and scrolling to the day that I wrote the notes on. 
-So I can look at my notes
+### **View Notes**
 
-	Acceptance Criteria:
-Clicking on a trip on the homepage would redirect the user to an individual trip page which would display all the notes written by the user.
+* As a logged-in user, I can view my notes by clicking on the individual trip page and scrolling to the day that I wrote the notes on. 
+  * So I can look at my notes
+
+* Acceptance Criteria:
+  * An individual trip page should display all the notes written for that trip and its days.
  
-	Updating the Notes
-	A logged-in user can edit their notes
-So I can correct any mistakes or add onto my previous notes. 
-	Acceptance Criteria:
-There is an edit button on the individual trip page which allows the user to update their notes through a form that will pop up. 
-If a user is not the owner of the notes, then the edit button will not show up. 
-The owner of the notes can edit their notes. 
-If the edits are invalid or empty, then an error message will pop up notifying the user to complete their notes correctly. 
-Once the edit form is completed, the updated notes will show up on the individual trip page. 
-	Deleting Notes
-		As a logged in user, I can delete any notes that I own
-So I can remove notes that are no longer needed.
-	Acceptance Criteria:
-There is a delete button for notes on the individual trips page that will allow the user to delete their notes.
-If a user is not the owner of the notes, then the delete button will not show up. 
-Once the delete button is pressed, the note will be removed from the individual pet page. 
+### **Updating the Notes**
+* A logged-in user can edit their own notes
+  * So I can correct any mistakes or add onto my previous notes. 
+* Acceptance Criteria:
+  * If the user is the owner of a note, there will be an edit button which allows the user to update that note through a form that will pop up. 
+  * If a user is not the owner of the note then the edit button will not show up. 
+  * If the edits are empty or invalid, then an error message will pop up notifying the user to complete their notes correctly. 
+  * Once the edit form is completed and submitted successfully, the note will update automatically. 
+	
+### **Deleting Notes**
+* As a logged in user, I can delete any notes that I own
+  * So I can remove notes that are no longer needed.
+* Acceptance Criteria:
+* If a user is the owner, there will be a delete button for each note they own on the trip page.
+* If a user is not the owner of the note, then the delete button will not show up. 
+* Once the delete button is pressed, the note will be removed. 
 
 
 
