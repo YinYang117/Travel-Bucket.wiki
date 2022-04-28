@@ -50,7 +50,7 @@
 
 ## **Trips**
 
-* As a logged in User:
+As a logged in User:
 
 ### **View**
 
@@ -110,7 +110,7 @@
 
 ## **Events**
 
-* As a logged in User:
+As a logged in User:
 
 ### **View**
 
@@ -159,7 +159,7 @@
 
 ## **Notes**
 
-* As a logged in User:
+As a logged in User:
 
 ### **View**
 
