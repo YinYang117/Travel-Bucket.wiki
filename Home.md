@@ -8,5 +8,5 @@ List of features needed for the minimum viable product, MVP
 List of User Stories based on the feature list, and the acceptance criteria for the stories. 
 
 ## [Database Schema](https://github.com/YinYang117/Travel-Bucket/wiki/Database-Schema)
-TBD..
+The Database schema for the website in line with the provided Feature list, User stories and Acceptance Criteria.
 
