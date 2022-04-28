@@ -1,0 +1,1 @@
+# Database Schema for Travel Bucket in postgreSQL 
