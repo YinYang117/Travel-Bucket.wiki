@@ -173,6 +173,7 @@ As a logged in User:
 ### **Create**
 * On the TravelBucket website I would like to post notes
   * So I can write details pertaining to my trip for specific days
+
 *Acceptance Criteria: 
   * A button on the trip page, and each day of the trip, allows a user to post a note. 
     * Clicking the button, a form will pop up to ask the user to write a note. 
@@ -183,8 +184,9 @@ As a logged in User:
 	
 
 ### **Update**
-* I can edit their own notes
+* I can edit my own notes
   * So I can correct any mistakes or add onto my previous notes. 
+
 * Acceptance Criteria:
   * If the user is the owner of a note, there will be an edit button which allows the user to update that note through a form that will pop up. 
   * If a user is not the owner of the note then the edit button will not show up. 
@@ -198,7 +200,18 @@ As a logged in User:
 * Acceptance Criteria:
   * If a user is the owner, there will be a delete button for each note they own on the trip page.
   * If a user is not the owner of the note, then the delete button will not show up. 
-  * Once the delete button is pressed, the note will be removed. 
+  * Once the delete button is pressed, a confirmation modal will pop to ask for confirmation, then the note will be removed. 
+
+
+## **Sharing Trips**
+
+### **Add Other Users to edit an existing trip**
+
+* When I'm on the /trip/:tripId page:
+  *  As a trip owner, I am able to share the edit privilege on my trip by adding other users through typing their username or email
+     *  So that I can invite and share my trip access for other users to view the trip and edit events
+  *  As a trip owner, I am also able to remove other added users from this trip. 
+     *  So that I have the privilege to manage the trip with other added users as the trip owner 
 
 
 
