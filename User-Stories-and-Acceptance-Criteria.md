@@ -74,11 +74,11 @@ As a logged in User:
   * So that I can create a new trip to plan.
 
 * Acceptance Criteria:
- * On the user’s home page, there should be an ‘Add trip’ button.
- * The ‘Add trip’ button should open a form to create a new trip with all necessary form fields.
- * The form should clearly indicate what information is necessary.
- * If the form is submitted with invalid data, the form should re-render with error messages.
- * If the form is submitted correctly, the modal disappears and the new trip is dynamically added and updated.
+  *  On the user’s home page, there should be an ‘Add trip’ button.
+  *  The ‘Add trip’ button should open a form to create a new trip with all necessary form fields.
+  *  The form should clearly indicate what information is necessary.
+  *  If the form is submitted with invalid data, the form should re-render with error messages.
+  *  If the form is submitted correctly, the modal disappears and the new trip is dynamically added and updated.
 
 ### **Update**
 
@@ -174,7 +174,7 @@ As a logged in User:
 * On the TravelBucket website I would like to post notes
   * So I can write details pertaining to my trip for specific days
 
-*Acceptance Criteria: 
+* Acceptance Criteria: 
   * A button on the trip page, and each day of the trip, allows a user to post a note. 
     * Clicking the button, a form will pop up to ask the user to write a note. 
     * A submit button on the form allows the user to submit their note.
