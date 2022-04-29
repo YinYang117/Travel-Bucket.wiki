@@ -10,11 +10,11 @@ each route should be proceeded with '/api'
 * /trips/new | post | creates a new trip
 * /trips/:tripId | put | edits an existing trip
 * /trips/:tripId | delete | deletes a trip
+* /trips/:tripId/events | get | gets all events relating to a trip
 
 ## Events
 * /events/:eventId | get | returns a event
-* /trips/:tripId/events | get | gets all events relating to a trip
-* /trips/:tripId/events/new | post | creates a new event
+* /events/new | post | creates a new event
 * /events/:eventId | put | edits an existing event
 * /events/:eventId | delete | deletes a event
 
