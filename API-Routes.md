@@ -19,12 +19,12 @@ each route should be proceeded with '/api'
 * /events/:eventId | delete | deletes a event
 
 ## Notes
-* /discussions/ | get | gets all discussions
-* /discussions/product/:productId | get | gets all discussions for a specific product
-* /discussions/user/:userId | get | gets all discussions for a specific user
-* /discussions/new | post | creates new discussion
-* /discussions/:discussionId | put | submit edits to an existing discussion at this id
-* /discussions/:discussionId | delete | deletes discussion at this id 
+* /notes/ | get | gets all discussions
+* /notes/product/:productId | get | gets all discussions for a specific product
+* /notes/user/:userId | get | gets all discussions for a specific user
+* /notes/new | post | creates new discussion
+* /notes/:noteId| put | submit edits to an existing discussion at this id
+* /notes/:noteId | delete | deletes discussion at this id 
 
 ## Trip Invites
 * /trips/:tripId
