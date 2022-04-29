@@ -14,7 +14,7 @@ Also on this page, there will be options to create a new trip or select one of t
 <br>
 <br>
 <br>
-"/:userId/:tripId"
+"/:tripId"
 
 This page lays out the details for an individual trip. Users can see how long the trip details like the title, main location, description, length of the trip divided into days, events on each day, notes for the trip, and notes on each day of the trip that any invited user for this trip has created.
 All actions, such as changing trip details, creating new events, adding notes, or editing / deleting events and notes will take place on the same page and automatically display those updates.
