@@ -13,6 +13,11 @@ each route should be proceeded with '/api'
 * /trips/:tripId/events | get | gets all events for this trip
 * /trips/:tripId/notes | get | gets all notesfor a this trip
 
+## Trip Invites
+* /trips/:tripId/users | get | user owner and all invited users on a trip
+* /trips/:tripId/users/:userId | post | add a user to your trip
+* /trips/:tripId/users/:userId | delete | delete a user from your trip
+
 ## Events
 * /events/:eventId | get | returns a event
 * /events/new | post | creates a new event
@@ -23,9 +28,6 @@ each route should be proceeded with '/api'
 * /notes/new | post | creates new note
 * /notes/:noteId | put | submit edits to a note
 * /notes/:noteId | delete | delete this note
-
-## Trip Invites
-* /trips/:tripId
 
 ## Session
 * /session/ | post | login with credentials and password
