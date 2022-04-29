@@ -7,7 +7,7 @@ On this page there will be splash art that creates a visual journey on how to us
 <br>
 <br>
 <br>
-"/:userId"
+"/home"
 
 Main page once a user has logged in. This route will show the user a list of all their trips they've made or been invited into.
 Also on this page, there will be options to create a new trip or select one of their existing trips.
