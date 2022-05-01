@@ -3,7 +3,8 @@ Travel Bucket uses the following api routes,
 each route should be proceeded with '/api'
 
 ## User
-* /users/ : post : creates a new user
+* /users/ | post | creates a new user
+* /users/:id | get | returns User with that id
 
 ## Trips
 * /trips/:tripId | get | returns a trip
