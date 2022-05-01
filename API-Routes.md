@@ -6,6 +6,13 @@ each route should be proceeded with '/api'
 * /users/ | post | creates a new user
 * /users/:id | get | returns User with that id
 
+## Auth
+* /auth/ | get | Authenticates a User
+* /auth/login | post | Logs in a User
+* /auth/logout | get | Logs out a User
+* /auth/signup | post | Creates a new user and logs them in
+* /auth/unauthorized | get | Returns unauthorized JSON when flask-login authentication fails
+
 ## Trips
 * /trips/:tripId | get | returns a trip
 * /trips/new | post | creates a new trip
