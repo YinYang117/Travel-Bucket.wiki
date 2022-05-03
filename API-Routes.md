@@ -29,12 +29,12 @@ each route should be proceeded with '/api'
 
 ## Events
 * /events/:eventId | get | returns a event (?)
-* /events/new | post | creates a new event (/new)
+* /events/new | post | creates a new event (no /new)
 * /events/:eventId | put | edits an existing event
 * /events/:eventId | delete | deletes a event
 
 ## Notes
-* /notes/new | post | creates new note
+* /notes/new | post | creates new note (no /new)
 * /notes/:noteId | put | submit edits to a note
 * /notes/:noteId | delete | delete this note
 
