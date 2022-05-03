@@ -28,8 +28,8 @@ each route should be proceeded with '/api'
 * /trips/:tripId/users/:userId | delete | delete a user from your trip
 
 ## Events
-* /events/:eventId | get | returns a event
-* /events/new | post | creates a new event
+* /events/:eventId | get | returns a event (?)
+* /events/new | post | creates a new event (/new)
 * /events/:eventId | put | edits an existing event
 * /events/:eventId | delete | deletes a event
 
