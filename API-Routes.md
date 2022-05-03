@@ -14,7 +14,7 @@ each route should be proceeded with '/api'
 * /auth/unauthorized | get | Returns unauthorized JSON when flask-login authentication fails
 
 ## Trips
-* /trips | get | returns all trips that a user owns or has been invited into
+* /trips/users/:userId | get | returns all trips that a user owns or has been invited into
 * /trips/:tripId | get | returns a trip
 * /trips/new | post | creates a new trip
 * /trips/:tripId | put | edits an existing trip
