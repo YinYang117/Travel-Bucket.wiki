@@ -34,7 +34,7 @@ each route should be proceeded with '/api'
 * /events/:eventId | delete | deletes a event
 
 ## Notes
-* /notes/new | post | creates new note (no /new)
+* /notes/ | post | creates new note
 * /notes/:noteId | put | submit edits to a note
 * /notes/:noteId | delete | delete this note
 
