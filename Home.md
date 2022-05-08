@@ -10,6 +10,6 @@ List of User Stories based on the feature list, and their respective acceptance 
 ## [Database Schema](https://github.com/YinYang117/Travel-Bucket/wiki/Database-Schema)
 The Database schema for the website in line with the provided Feature list, User stories and Acceptance Criteria.
 
-## Heroku Link
+## [Heroku Link](https://travel-bucket-app.herokuapp.com/)
 https://travel-bucket-app.herokuapp.com/
 
