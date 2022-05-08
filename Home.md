@@ -1,11 +1,11 @@
 # Welcome to the Travel-Bucket wiki!
-Travel Bucket, a Wanderlog clone, is a travel planning website for users to customize their own trip based on destination and available dates. Users are also able to add, edit, and delete any places/events to visit during the day; able to add, edit, delete any notes for the trip; and share the trip with other users with edit privileges. Make vacation planning a lot more useful and fun! 
+Travel Bucket, a Wanderlog clone, is a travel planning website for users to customize their own trip based on destination and available dates. Users are also able to add, edit, and delete any places/events to visit during the day; able to add, delete any notes for the trip; and share the trip with other users. Make vacation planning a lot more useful and fun! 
 
 ## [Feature List](https://github.com/YinYang117/Travel-Bucket/wiki/MVP-Feature-List)
 List of features needed for the minimum viable product, MVP
 
 ## [User Stories and Acceptance Criteria](https://github.com/YinYang117/Travel-Bucket/wiki/User-Stories-and-Acceptance-Criteria)
-List of User Stories based on the feature list, and the acceptance criteria for the stories. 
+List of User Stories based on the feature list, and their respective acceptance criteria.
 
 ## [Database Schema](https://github.com/YinYang117/Travel-Bucket/wiki/Database-Schema)
 The Database schema for the website in line with the provided Feature list, User stories and Acceptance Criteria.
