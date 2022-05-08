@@ -22,7 +22,7 @@ each route should be proceeded with '/api'
 * /trips/:tripId/events | get | gets all events for this trip
 
 ## Trip Invites
-* /trips/:tripId/users | get | user owner and all invited users on a trip
+* /trips/:tripId/users | get | trip owner and all invited users on a trip
 * /trips/:tripId/users/:userId | post | add a user to your trip
 * /trips/:tripId/users/:userId | delete | delete a user from your trip
 
