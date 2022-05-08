@@ -16,7 +16,7 @@ each route should be proceeded with '/api'
 ## Trips
 * /trips/users/:userId | get | returns all trips that a user owns or has been invited into
 * /trips/:tripId | get | returns a trip
-* /trips/new | post | creates a new trip
+* /trips/ | post | creates a new trip
 * /trips/:tripId | put | edits an existing trip
 * /trips/:tripId | delete | deletes a trip
 * /trips/:tripId/events | get | gets all events for this trip
