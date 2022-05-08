@@ -13,6 +13,6 @@ The Database schema for the website in line with the provided Feature list, User
 ## [Heroku Link](https://travel-bucket-app.herokuapp.com/)
 https://travel-bucket-app.herokuapp.com/
 
-## [API Routes] (https://github.com/YinYang117/Travel-Bucket/wiki/API-Routes)
+## [API Routes](https://github.com/YinYang117/Travel-Bucket/wiki/API-Routes)
 API routes that  will be used by the frontend routes for accessing the database from the backend
 
