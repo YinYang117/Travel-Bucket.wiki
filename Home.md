@@ -16,3 +16,6 @@ https://travel-bucket-app.herokuapp.com/
 ## [API Routes](https://github.com/YinYang117/Travel-Bucket/wiki/API-Routes)
 API routes that  will be used by the frontend routes for accessing the database from the backend
 
+## [Frontend Routes](https://github.com/YinYang117/Travel-Bucket/wiki/Front-End-Routes)
+Routes that the user can interact with
+
