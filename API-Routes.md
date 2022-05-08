@@ -23,23 +23,22 @@ each route should be proceeded with '/api'
 
 ## Trip Invites
 * /trips/:tripId/users | get | trip owner and all invited users on a trip
-* /trips/:tripId/users/:userId | post | add a user to your trip
-* /trips/:tripId/users/:userId | delete | delete a user from your trip
+* /trips/:tripId/users/:userId | post | adds a user to your trip
+* /trips/:tripId/users/:userId | delete | deletes a user from your trip
 
 ## Events
 * /events/:eventId | get | returns an event
 * /events/ | post | creates a new event
-* /events/:eventId | put | edit an existing event
-* /events/:eventId | delete | delete an event
+* /events/:eventId | put | edits an existing event
+* /events/:eventId | delete | deletes an event
 
 ## Notes
 * /notes/ | post | creates new note
-* /notes/:noteId | put | submit edits to a note
-* /notes/:noteId | delete | delete this note
-* /notes/trips/:tripId | get | gets all notes for a this trip
+* /notes/:noteId | delete | deletes this note
+* /notes/trips/:tripId | get | gets all notes for the trip
 
 ## Session
-* /session/ | post | login with credentials and password
-* /session/ | delete | log out the user
-* /session/ | get | restore session user
+* /session/ | post | logins with credentials and password
+* /session/ | delete | logs out the user
+* /session/ | get | restores session user
 
